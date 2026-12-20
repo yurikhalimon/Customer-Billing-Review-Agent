@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-cabuspartpayment-0002-mcp-server
+  description: Exposes SAP S/4HANA Contract Accounting Business Partner Payment API as MCP tools for contract payment terms retrieval (read-only)
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_CABUSPARTPAYMENT_0002
+    kind: api
+    ordId: sap.s4:apiResource:API_CABUSPARTPAYMENT_0002:v2
+
+provides:
+  apis:
+    - name: sap-s4-cabuspartpayment-0002-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:customer-billing-review-e86c1.sap-s4-cabuspartpayment-0002-mcp-server:v1

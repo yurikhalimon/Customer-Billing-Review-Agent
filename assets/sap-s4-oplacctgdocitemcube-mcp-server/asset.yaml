@@ -1,0 +1,21 @@
+apiVersion: asset.sap/v1
+kind: Asset
+type: mcp-server
+
+metadata:
+  name: sap-s4-oplacctgdocitemcube-mcp-server
+  description: Exposes SAP S/4HANA Accounting Document Read API as MCP tools for retrieving clearing status, payment dates, due dates, and outstanding balances (read-only)
+  version: "1.0.0"
+  translation: mcp-translation/translation.json
+  apiSpec: mcp-translation/api-spec.edmx
+
+requires:
+  - name: API_OPLACCTGDOCITEMCUBE_SRV
+    kind: api
+    ordId: sap.s4:apiResource:API_OPLACCTGDOCITEMCUBE_SRV:v1
+
+provides:
+  apis:
+    - name: sap-s4-oplacctgdocitemcube-mcp-server
+      kind: mcp-server
+      ordId: customer.build:apiResource:customer-billing-review-e86c1.sap-s4-oplacctgdocitemcube-mcp-server:v1

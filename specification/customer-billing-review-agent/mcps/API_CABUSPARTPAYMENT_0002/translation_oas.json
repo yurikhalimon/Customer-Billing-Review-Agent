@@ -1,0 +1,2 @@
+Tool returned an error:
+Unable to generate MCP translation: tools[12] ("POST__batch").openApiType.parameters[0]: parameter override "operations" does not match any base parameter. Available: body (body)

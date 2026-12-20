@@ -1,0 +1,13 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: customer-billing-review-e86c1
+  version: "1.0.0"
+  description: Customer Billing Review Agent — AI agent that helps billing specialists review customer accounts by comparing billing and contract payment information from SAP S/4HANA
+
+assets:
+  - ref: ./assets/customer-billing-review-agent/asset.yaml
+  - ref: ./assets/sap-s4-ce-billingdocument-0001-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-cabuspartpayment-0002-mcp-server/asset.yaml
+  - ref: ./assets/sap-s4-oplacctgdocitemcube-mcp-server/asset.yaml
